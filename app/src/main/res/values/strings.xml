@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">DSP Station</string>
+    <string name="dsp_brand">DSP</string>
+    <string name="dsp_subtitle">ADVANCE MUSIC STATION</string>
+    <string name="tab_equalizer">Equalizer</string>
+    <string name="tab_delay">Delay</string>
+    <string name="tab_volume">Volume</string>
+    <string name="tab_effect">Effect</string>
+    <string name="tab_frequency">Frequency</string>
+    <string name="tab_tuning">Tuning</string>
+    <string name="action_reset">RESET</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_load_audio">Load Audio</string>
+    <string name="cd_prev_preset">Previous preset</string>
+    <string name="cd_next_preset">Next preset</string>
+</resources>

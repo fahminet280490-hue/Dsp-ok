@@ -1,0 +1,6 @@
+{
+  "name": "DSP Station",
+  "description": "15-band graphic equalizer and real-time audio DSP station with time alignment, crossover filters, effects, and GitHub APK CI build.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
